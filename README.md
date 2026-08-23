@@ -64,7 +64,7 @@ requisição → rota → middleware de validação → controlador → model �
 **1. Clone o repositório**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/api-connect-jessica-gois.git
+git clone https://github.com/jessicagois/api-connect-jessica-gois.git
 ```
 
 **2. Acesse a pasta do projeto**
